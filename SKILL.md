@@ -1,13 +1,22 @@
 ---
 name: ai-monitor-pro
-version: 3.5.1
-description: > AI-Монитор PRO — операционный надзор за стройкой и ИТ-инфраструктурой. Для прорабов, директоров стройки, CTO и DevOps-лидов. Мониторинг объектов по фото, контроль качества и сроков, фото-отчёты прорабу, алёрты о нарушениях и несоответствиях, дашборд инцидентов, SLA, capacity planning, post-mortem. Заменяет надзор-инженера на объекте на 40-60%. Русский язык нативно, строй-ниша, proof с рублёвыми ROI 25x. Construction site monitoring, photo reports, quality control, incident playbook.
+version: 3.5.2
+author: RAAI (OOO RAAI)
+license: MIT
 price: 30000
-target_audience: "Прораб, директор стройки, CTO, DevOps-лид. Объект 2+ бригад / инфраструктура 3+ серверов"
-metadata: openclaw: emoji: "🚨" security_level: L1 always: false requires: env: - OPENAI_API_KEY # или ANTHROPIC_API_KEY optional: env: - ANTHROPIC_API_KEY - TELEGRAM_BOT_TOKEN - GOOGLE_SHEETS_CREDENTIALS_JSON - SMTP_HOST
-triggers: # Строительный надзор (RU) - "мониторинг стройки" - "надзор на объекте" - "фото-отчёт" - "контроль качества" - "нарушение сроков" - "несоответствие нормам" - "акт нарушений" - "фото с объекта" - "осмотр объекта" - "проверка работ" - "приёмка работ" - "дефектовка" - "контроль прораба" - "отчёт директору" # ИТ-мониторинг (RU) - "дашборд" - "обзор системы" - "статус инфраструктуры" - "алерт" - "инцидент" - "SLA" - "uptime" - "post-mortem" - "разбор инцидента" - "capacity" - "утренний отчёт" - "отчёт для CEO" # EN triggers - "construction monitoring" - "site inspection" - "quality control" - "construction supervisor" - "photo report" - "violation alert" - "dashboard" - "incident" - "post-mortem" - "SLA monitoring" - "capacity planning"
-tags: - russian - construction - monitoring - qa - dogfooded - строй-ниша - инфраструктура
---- # AI-Монитор PRO ## 5 ДИФФЕРЕНЦИАТОРОВ (почему не просто промпт) **1. Русский язык нативно.** Ни один из аналогов на ClawHub / PromptBase не заточен под русскую строй-нишу. Команды звучат как в разговоре: «фото с объекта», «нарушение сроков», «акт». **2. Строй-ниша + ИТ-инфраструктура в одном.** Прораб контролирует объект по фото. CTO мониторит серверы. Один скилл — два контура. **3. Заменяет надзор-инженера на 40-60%.** Не требует выезда. Анализ фото, структурированный фото-отчёт, алёрт директору — в одном потоке. **4. Proof с рублёвыми ROI 25x.** Реальные кейсы: экономия на штрафах, MTTR 60→15 мин, видимость для CEO без технического погружения. **5. Три уровня продукта:**
+price_currency: RUB
+description: >
+  AI monitoring for construction sites and IT infrastructure: dashboards, alerts, incident playbooks, photo reports, SLA and capacity control.
+tags:
+- monitoring
+- construction
+- infrastructure
+- incidents
+- sla
+- dogfooded
+---
+
+# AI-Монитор PRO ## 5 ДИФФЕРЕНЦИАТОРОВ (почему не просто промпт) **1. Русский язык нативно.** Ни один из аналогов на ClawHub / PromptBase не заточен под русскую строй-нишу. Команды звучат как в разговоре: «фото с объекта», «нарушение сроков», «акт». **2. Строй-ниша + ИТ-инфраструктура в одном.** Прораб контролирует объект по фото. CTO мониторит серверы. Один скилл — два контура. **3. Заменяет надзор-инженера на 40-60%.** Не требует выезда. Анализ фото, структурированный фото-отчёт, алёрт директору — в одном потоке. **4. Proof с рублёвыми ROI 25x.** Реальные кейсы: экономия на штрафах, MTTR 60→15 мин, видимость для CEO без технического погружения. **5. Три уровня продукта:**
 - **Скилл (эта коробка):** ставится за 15 мин, работает в Claude/OpenClaw. Цена: 30 000 ₽.
 - **Агент (уровень 2):** подключён к Telegram-каналу прораба, Google Sheets журнал, авто-уведомления директору. Разворачивает RAAI. Цена: 50-120 000 ₽.
 - **Приложение (уровень 3):** client-owned monitoring dashboard with incident/photo history and mobile view for foreman. Цена: от 150 000 ₽. --- # AI-Монитор PRO **Операционный центр управления инфраструктурой.**
